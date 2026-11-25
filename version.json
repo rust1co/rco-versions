@@ -9,10 +9,10 @@
     "stable": "2.0.35"
   },
   "vehicles": {
-    "latest": "0.1.140",
+    "latest": "0.1.141",
     "minimum": "0.1.0",
-    "releasedAt": "2026-11-15",
-    "message": "RCO Vehicles 0.1.140: trunks can require an accessory, native prompts never count one press twice, and a new KeyHint export for vehicle scripts (the Atlas uses it to load cars)."
+    "releasedAt": "2026-11-25",
+    "message": "RCO Vehicles 0.1.141: refuelling is open to edit in server/fuel.lua, so the pumps and jerry cans can fill vehicles from your own scripts or fuel systems."
   },
   "gym": {
     "latest": "0.0.92",
