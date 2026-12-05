@@ -1,12 +1,12 @@
 {
   "identity": {
-    "latest": "2.0.35",
+    "latest": "2.0.36",
     "minimum": "1.7.0",
-    "releasedAt": "2026-11-23",
-    "message": "RCO Identity 2.0.35: another character's body paint and skin tone no longer show on the upper body after picking a character."
+    "releasedAt": "2026-12-05",
+    "message": "RCO Identity 2.0.36: saving in the clothing store no longer fails because of MP clothes; an MP item or color the server could not verify is saved as chosen."
   },
   "channels": {
-    "stable": "2.0.35"
+    "stable": "2.0.36"
   },
   "vehicles": {
     "latest": "0.1.141",
