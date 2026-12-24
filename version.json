@@ -1,12 +1,12 @@
 {
   "identity": {
-    "latest": "2.0.36",
+    "latest": "2.0.38",
     "minimum": "1.7.0",
-    "releasedAt": "2026-12-05",
-    "message": "RCO Identity 2.0.36: saving in the clothing store no longer fails because of MP clothes; an MP item or color the server could not verify is saved as chosen."
+    "releasedAt": "2026-12-23",
+    "message": "RCO Identity 2.0.38: boots can be taken off with the quick clothing commands while a skirt or a dress is worn."
   },
   "channels": {
-    "stable": "2.0.36"
+    "stable": "2.0.38"
   },
   "vehicles": {
     "latest": "0.1.141",
