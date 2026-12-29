@@ -1,12 +1,12 @@
 {
   "identity": {
-    "latest": "2.0.38",
+    "latest": "2.0.39",
     "minimum": "1.7.0",
-    "releasedAt": "2026-12-23",
-    "message": "RCO Identity 2.0.38: boots can be taken off with the quick clothing commands while a skirt or a dress is worn."
+    "releasedAt": "2026-12-29",
+    "message": "RCO Identity 2.0.39: new exports in rco-appearance for the bandana, ToggleBandana, SetBandana and IsBandanaUp, plus a /bandana command that pulls the worn multiplayer bandana up over the face and back down."
   },
   "channels": {
-    "stable": "2.0.38"
+    "stable": "2.0.39"
   },
   "vehicles": {
     "latest": "0.1.141",
