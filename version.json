@@ -1,12 +1,12 @@
 {
   "identity": {
-    "latest": "2.0.39",
+    "latest": "2.0.40",
     "minimum": "1.7.0",
-    "releasedAt": "2026-12-29",
-    "message": "RCO Identity 2.0.39: new exports in rco-appearance for the bandana, ToggleBandana, SetBandana and IsBandanaUp, plus a /bandana command that pulls the worn multiplayer bandana up over the face and back down."
+    "releasedAt": "2026-12-31",
+    "message": "RCO Identity 2.0.40: fixes a multiplayer bandana that stayed up when /bandana was used again and lost its custom colour while raised."
   },
   "channels": {
-    "stable": "2.0.39"
+    "stable": "2.0.40"
   },
   "vehicles": {
     "latest": "0.1.141",
